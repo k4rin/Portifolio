@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Outlet } from 'react-router-dom'
 import "./App.css";
+import "./index.css";
 import Navbar from './components/Navbar.jsx';
 import { useContext } from 'react';
 import { ThemeContext } from './context/ThemeContext.jsx';
@@ -10,7 +11,7 @@ function App() {
 
   return (
     <>
-      <div className= {`App ${theme ==="dark" ? "dark-theme" : ""}`}>
+      <div className= {`App ${theme ==="dark" ? "dark-theme" : "light-theme"}`}>
         <Navbar />
         <Outlet />
         </div>

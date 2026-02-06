@@ -7,14 +7,14 @@ import Home from "./routes/Home.jsx";
 import Contact from "./routes/Contact.jsx";
 import { ThemeProvider } from './context/ThemeContext.jsx';
 
-
+// Rotas da aplicação
 const router = createBrowserRouter([
   {
     path: "/",
     element: <App />,
     children: [
       { path: "/", element: <Home /> },
-      { path: "/contact", element: <Contact /> },
+      { path: "/contato", element: <Contact /> },
     ],
   },
 ]);
